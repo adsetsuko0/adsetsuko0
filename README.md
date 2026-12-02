@@ -93,21 +93,6 @@ Here are some projects I'm working on and developing:
 
 ---
 
-## GitHub Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=adsetsuko0&show_icons=true&theme=github_dark&hide_border=true"
-    alt="GitHub Stats"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=adsetsuko0&layout=compact&theme=github_dark&hide_border=true"
-    alt="Top Languages"
-  />
-</p>
 
 --- 
 
