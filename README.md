@@ -1,4 +1,4 @@
-# Anna Ermak — `Python Backend Developer`
+# Anna Ermak - `Python Backend Developer`
 
 > Building reliable applications. Exploring modern technologies. Growing every day.
 
